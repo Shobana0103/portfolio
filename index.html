@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shobana G | Computer Science &amp; Engineering Portfolio</title>
+    
+    <!-- Safe External CSS Libraries -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" crossorigin="anonymous" />
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-dot"></span>Shobana<span>.G</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#milestones" class="nav-link">Milestones</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark or light theme" title="Switch Theme">
+                    <i class="fa-solid fa-sun" id="theme-icon"></i>
+                </button>
+                <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="badge">
+                    <i class="fa-solid fa-sparkles"></i> B.E. Computer Science &amp; Engineering &bull; KPRIET
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Shobana G</span>
+                </h1>
+                <p class="hero-subtitle">
+                    I am a <span id="typing-text" class="typing-highlight"></span><span class="cursor">|</span>
+                </p>
+                <p class="hero-description">
+                    First-year Computer Science undergraduate driven by curiosity for software systems, sustainable engineering prototypes, and impactful public speaking. Turning complex technical concepts into clean, human-centered solutions.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore Projects <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Get in Touch
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Tech Certifications</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">1st</span>
+                        <span class="stat-label">District Orator Awards</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">2030</span>
+                        <span class="stat-label">GATE &amp; Tech Goal</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="150">
+                <div class="profile-card">
+                    <div class="card-header-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="code-snippet">
+                        <pre><code><span class="kw">const</span> <span class="var">shobana</span> = {
+  <span class="prop">role</span>: <span class="str">"CSE Undergraduate"</span>,
+  <span class="prop">college</span>: <span class="str">"KPR Institute of Engg & Tech"</span>,
+  <span class="prop">hometown</span>: <span class="str">"Thanjavur &rarr; Coimbatore"</span>,
+  <span class="prop">interests</span>: [
+    <span class="str">"C &amp; MATLAB Programming"</span>,
+    <span class="str">"Generative AI"</span>,
+    <span class="str">"Cybersecurity"</span>,
+    <span class="str">"Tamil Oratory &amp; Design"</span>
+  ],
+  <span class="prop">mindset</span>: <span class="str">"Adaptable &amp; Growth-Oriented"</span>
+};</code></pre>
+                    </div>
+                    <div class="card-footer-tag">
+                        <i class="fa-solid fa-circle-check"></i> Open to Collaborations &amp; Hackathons
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Bridging Logic, Creativity &amp; Communication</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="about-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Driven by Passion for Computing</h3>
+                    <p>
+                        Chose Computer Science and Engineering at KPR Institute of Engineering and Technology out of genuine fascination for software, algorithms, and emerging AI technologies. Currently building strong foundations in C programming, MATLAB, and full-stack web fundamentals.
+                    </p>
+                </div>
+
+                <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="about-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+                    <h3>Leader &amp; Award-Winning Orator</h3>
+                    <p>
+                        Multiple-time District Level Tamil Speech Competition 1st prize winner and active Youth Talk speaker. Skilled at coordinating student teams, breaking down complex ideas visually, and communicating with clarity and empathy.
+                    </p>
+                </div>
+
+                <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="about-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Visual Thinker &amp; Lifelong Learner</h3>
+                    <p>
+                        Passionate about visual design, presentations, and creative storytelling. Beyond academics, I unwind with music and aspire to learn classical Bharatanatyam and violin while preparing steadily for top tech placements and GATE.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Technical &amp; Creative Toolkit</h2>
+            </div>
+
+            <div class="skills-wrapper">
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <h3><i class="fa-solid fa-code"></i> Programming &amp; Engineering</h3>
+                    <div class="skill-tags">
+                        <span class="skill-pill">C Programming</span>
+                        <span class="skill-pill">MATLAB</span>
+                        <span class="skill-pill">HTML5 &amp; CSS3</span>
+                        <span class="skill-pill">JavaScript (ES6+)</span>
+                        <span class="skill-pill">Generative AI Foundations</span>
+                        <span class="skill-pill">Problem Solving &amp; Flowcharts</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-pill">Google AI Studio</span>
+                        <span class="skill-pill">Canva Design</span>
+                        <span class="skill-pill">MS PowerPoint &amp; Excel</span>
+                        <span class="skill-pill">Google Workspace</span>
+                        <span class="skill-pill">Git &amp; Web Basics</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <h3><i class="fa-solid fa-people-group"></i> Leadership &amp; Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-pill">Public Speaking (Tamil &amp; English)</span>
+                        <span class="skill-pill">Team Coordination</span>
+                        <span class="skill-pill">Design Thinking</span>
+                        <span class="skill-pill">Technical Presentation</span>
+                        <span class="skill-pill">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects &amp; Research</h2>
+                <p class="section-desc">Click any project to inspect its architecture, team collaboration, and outcomes.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-aos="fade-up" data-aos-delay="100" data-project="green-energy">
+                    <div class="project-badge">Hardware + Bio-Tech Prototype</div>
+                    <div class="project-icon-box"><i class="fa-solid fa-seedling"></i></div>
+                    <h3 class="project-title">Secret Green Energy Revealed</h3>
+                    <p class="project-summary">
+                        Engineered a working Plant-Microbial Fuel Cell (P-MFC) model with Team Bio Watt 5 to harvest clean bio-electricity directly from living plants using zinc and copper electrodes.
+                    </p>
+                    <div class="project-tech">
+                        <span>Bio-Electricity</span>
+                        <span>Zinc-Copper Electrodes</span>
+                        <span>Team Bio Watt 5</span>
+                    </div>
+                    <button class="project-link-btn" onclick="openProjectModal('green-energy')">
+                        View Case Study <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </button>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="cybersecurity">
+                    <div class="project-badge">Security &amp; Digital Safety</div>
+                    <div class="project-icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="project-title">Cybersecurity &amp; Digital Resilience</h3>
+                    <p class="project-summary">
+                        Designed and presented an interactive framework analyzing modern cyber threats, device lock-screen hardening, phishing defense, and personal digital hygiene.
+                    </p>
+                    <div class="project-tech">
+                        <span>Threat Analysis</span>
+                        <span>Device Hardening</span>
+                        <span>Visual Deck</span>
+                    </div>
+                    <button class="project-link-btn" onclick="openProjectModal('cybersecurity')">
+                        View Case Study <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </button>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-aos="fade-up" data-aos-delay="300" data-project="civic-tech">
+                    <div class="project-badge">Design Thinking &amp; Civic Tech</div>
+                    <div class="project-icon-box"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3 class="project-title">Civic Transparency &amp; Smart Transit</h3>
+                    <p class="project-summary">
+                        Applied 10g-100g-1000g scalable design thinking to formulate digital solutions for rural governance transparency (Meri Panchayat) and campus transit tracking.
+                    </p>
+                    <div class="project-tech">
+                        <span>Design Thinking</span>
+                        <span>Public Accountability</span>
+                        <span>System Mapping</span>
+                    </div>
+                    <button class="project-link-btn" onclick="openProjectModal('civic-tech')">
+                        View Case Study <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestones & Certifications Section -->
+    <section id="milestones" class="section section-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certifications &amp; Key Milestones</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">November 2026</span>
+                        <h3>Google Gemini Certification</h3>
+                        <p>Certified in generative AI fundamentals, prompt engineering workflows, and practical AI productivity tools.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">October 2026</span>
+                        <h3>Youth Talk Orator — "Gratitude for Failure"</h3>
+                        <p>Delivered an impactful 3-minute stage talk at KPRIET highlighting iterative resilience through James Dyson's 5,126 prototypes.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">September 2026</span>
+                        <h3>Full Stack Web Development &amp; HCL Certification</h3>
+                        <p>Completed hands-on web development training with Anapty CodeEmy Technologies and earned industry recognition from HCL.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">School &amp; District Honors</span>
+                        <h3>District-Level Tamil Oratory Champion</h3>
+                        <p>Won multiple 1st prizes across intra-school, inter-school, and district-level speech competitions, including recognition from the District Collector.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-box" data-aos="fade-up">
+                <div class="contact-info">
+                    <span class="section-tag">Connect</span>
+                    <h2>Let's Build &amp; Collaborate</h2>
+                    <p>
+                        Whether it's a hackathon team, a web development project, or a technical discussion, feel free to drop a message.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Coimbatore, Tamil Nadu, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>B.E. CSE, KPR Institute of Engineering and Technology</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span id="email-text">shobana.cse@example.com</span>
+                            <button class="copy-btn" id="copy-email-btn" title="Copy Email">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="sender-name">Your Name</label>
+                        <input type="text" id="sender-name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-email">Email Address</label>
+                        <input type="email" id="sender-email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-message">Message</label>
+                        <textarea id="sender-message" rows="4" placeholder="Tell me about your project or idea..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year"></span> Shobana G. Crafted with clean HTML, CSS &amp; JavaScript.</p>
+            <div class="social-links">
+                <a href="#home" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#home" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#contact" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="project-badge" id="modal-category">Category</span>
+            <h3 id="modal-title" class="modal-title">Project Title</h3>
+            <p id="modal-description" class="modal-description"></p>
+            <div class="modal-highlights">
+                <h4>Key Highlights &amp; Outcomes</h4>
+                <ul id="modal-list"></ul>
+            </div>
+            <div class="project-tech" id="modal-tags"></div>
+        </div>
+    </div>
+
+    <!-- Safe External JS (AOS) + Local Script -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
